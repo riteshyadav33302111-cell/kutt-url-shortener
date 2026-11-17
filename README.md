@@ -197,7 +197,7 @@ The original URL and its corresponding short identifier are stored in MongoDB.
 
 ### 4. Short URL is generated
 
-KUTT returns a compact URL that can be copied and shared.
+KUTT returns a compact URL that can be copied and shared..
 
 ### 5. User visits the short URL
 
